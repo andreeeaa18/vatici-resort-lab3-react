@@ -1,0 +1,295 @@
+.downbarContainer {
+  border-radius: 80px 80px 0 0;
+  width: 100%;
+  height: 328px;
+  background: #e9f2d0;
+  padding: 78px 94px;
+  box-sizing: border-box;
+}
+
+.downbarContainer .downbarContent {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.downbarContainer .downbarContent .contentBox {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  max-width: 483px;
+  width: 100%;
+  min-height: 172px;
+  height: 100%;
+}
+
+.downbarContainer .downbarContent .contentBox .linkedinBox {
+  display: flex;
+  justify-content: space-between;
+}
+
+.downbarContainer .downbarContent .contentBox .linkedinBox .linkedinCard {
+  border: 0.5px solid #506a47;
+  border-radius: 90px;
+  padding: 11px 18px;
+  width: 234px;
+  height: 40px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-decoration: none;
+}
+
+.downbarContainer
+  .downbarContent
+  .contentBox
+  .linkedinBox
+  .linkedinCard
+  .linkedinCardText {
+  font-family: Inter, serif;
+  font-weight: 300;
+  font-size: 12px;
+  text-align: center;
+  color: #083c00;
+  text-decoration: none;
+}
+
+.downbarContainer .downbarContent .contentBox .callBtnBox {
+  max-width: 190px;
+  width: 100%;
+  max-height: 172px;
+  height: 100%;
+}
+
+.downbarContainer .downbarContent .contentBox .callBtnBox .callBtn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 100px;
+  padding: 16px 23px;
+  width: 100%;
+  height: 51px;
+  background: #506a47;
+  border: none;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.downbarContainer .downbarContent .contentBox .callBtnBox .callNow {
+  font-weight: 400;
+  font-size: 16px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #e9f2d0;
+}
+
+.downbarContainer .downbarContent .contentBox .btnBox {
+  width: 190px;
+  height: 172px;
+}
+
+.downbarContainer .downbarContent .contentBox .btnBox .menuBtns {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  max-width: 190px;
+  width: 100%;
+  max-height: 172px;
+  height: 100%;
+}
+
+.downbarContainer .downbarContent .contentBox .btnBox .menuBtns .menuBtn {
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Inter, serif;
+  font-weight: 300;
+  font-size: 25px;
+  text-transform: capitalize;
+  color: #083c00;
+  border: 0.5px solid #506a47;
+  border-radius: 100px;
+  padding: 10px 29px;
+  width: 190px;
+  height: 52px;
+  box-sizing: border-box;
+}
+
+.downbarContainer .downbarContent .contentBox .btnBox .menuBtns .socialBox {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.downbarContainer
+  .downbarContent
+  .contentBox
+  .btnBox
+  .menuBtns
+  .socialBox
+  .socialBtn {
+  max-width: 91px;
+  width: 100%;
+  height: 52px;
+  border-radius: 144px;
+  border: 0.5px solid #506a47;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* .downbarContainer2 {
+  display: none;
+} */
+
+/* @media screen and (max-width: 1156px) {
+  .downbarContainer {
+    display: none;
+  } */
+
+.downbarContainer2 {
+  border-radius: 20px 20px 0 0;
+  width: 100%;
+  height: 226px;
+  background: #e9f2d0;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 22px;
+}
+
+.leftBox {
+  gap: 12px;
+  max-width: 173px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.callBtn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 100px;
+  padding: 16px 23px;
+  width: 100%;
+  height: 51px;
+  background: #506a47;
+  border: none;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.callNow {
+  font-weight: 400;
+  font-size: 16px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #e9f2d0;
+}
+
+.linkedinCard {
+  border: 0.5px solid #506a47;
+  border-radius: 90px;
+  padding: 11px 18px;
+  width: 234px;
+  height: 40px;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-decoration: none;
+}
+
+.linkedinCardText {
+  font-family: Inter, serif;
+  font-weight: 300;
+  font-size: 12px;
+  text-align: center;
+  color: #083c00;
+  text-decoration: none;
+}
+
+.rightBox {
+  max-width: 173px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.menuBtns {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  max-height: 130px;
+  gap: 12px;
+}
+
+.menuBtn {
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Inter, serif;
+  font-weight: 300;
+  font-size: 20px;
+  text-transform: capitalize;
+  color: #083c00;
+  border: 0.5px solid #506a47;
+  border-radius: 100px;
+  padding: 5px 29px !important;
+  box-sizing: border-box;
+}
+
+.socialBox {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+
+.socialBtn {
+  padding: 5px 29px !important;
+  max-width: 91px;
+  width: 100%;
+  border-radius: 144px;
+  border: 0.5px solid #506a47;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* } */
+
+@media screen and (max-width: 515px) {
+  .downbarContainer2 {
+    padding: 10px 8px !important;
+  }
+
+  .linkedinCard {
+    width: 172px !important;
+  }
+}
+@media screen and (max-width: 362px) {
+  .downbarContainer2 {
+    flex-direction: column;
+    height: fit-content;
+    gap: 24px;
+  }
+
+  .leftBox {
+    gap: 12px;
+  }
+
+  .rightBox {
+    height: 146px;
+  }
+
+  .menuBtns {
+    max-height: 115px;
+  }
+}

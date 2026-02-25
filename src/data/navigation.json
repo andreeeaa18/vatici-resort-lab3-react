@@ -1,0 +1,6 @@
+{
+  "links": [
+    { "label": "Contacte", "path": "/contacte" },
+    { "label": "Despre", "path": "/despre" }
+  ]
+}

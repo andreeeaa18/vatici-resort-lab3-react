@@ -1,0 +1,39 @@
+{
+  "first": {
+    "title": "Camping & Resort",
+    "description": "Vatici este o comună din raionul Orhei, Moldova. Este formată din trei sate: Curchi, Tabăra și Vatici. Pe teritoriul comunei se află Mănăstirea Ortodoxă Curchi."
+  },
+  "second": [
+    {
+      "title": "Evadare relaxantă",
+      "description": "Descoperă un rai ascuns în inima Moldovei, unde te poți bucura de liniște, natură și o atmosferă relaxantă."
+    },
+    {
+      "title": "Tradiție",
+      "description": "Savurează bucate tradiționale delicioase, pregătite cu grijă după rețete autentice, folosind ingrediente locale proaspete și de cea mai bună calitate, pentru a oferi o experiență culinară care îmbină gusturile și aromele bogate ale regiunii."
+    }
+  ],
+  "third": [
+    {
+      "title": "Conexiune cu natura",
+      "description": "Relaxează-te într-un cadru natural minunat, observă păsările cântătoare și animalele din împrejurimile resortului nostru din Vatici."
+    },
+    {
+      "title": "Paradisul fructelor",
+      "description": "Descoperă o oază de savoare cu o varietate de fructe proaspete și delicioase cultivate în livada resortului nostru din Vatici."
+    }
+  ],
+  "fourth": {
+    "title": "VATICI CAMPING & RESORT",
+    "description": "Bucură-te de tradiții și ospitalitate moldovenească la resortul nostru din Vatici. Explorează peisajele pitorești ale Orheiului și bucură-te de drumeții, ciclism sau alte activități în aer liber.",
+    "mapSrc": "https://maps.google.com/maps?width=100%25&height=600&hl=en&q=47.346187205311104,%2028.641778947209005+(Vatici%20Resort)&t=k&z=15&ie=UTF8&iwloc=B&output=embed"
+  },
+  "contacte": {
+    "title": "Contacte",
+    "reservationLabel": "Pentru rezervări"
+  },
+  "despre": {
+    "title": "Despre noi",
+    "description": "Vatici - un rai ascuns în inima Moldovei, unde te poți bucura de liniște, natură și o atmosferă relaxantă."
+  }
+}
